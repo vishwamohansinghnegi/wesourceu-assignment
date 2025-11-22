@@ -47,10 +47,11 @@ pip install -r requirements.txt
 
 ### 3\. Configuration
 
-Create a `.env` file in the root directory and add your Groq API key:
+Create a `.env` file in the root directory and add your Groq API key and HuggingFace Token:
 
 ```ini
 GROQ_API_KEY=your_api_key_here
+HUGGINGFACEHUB_API_TOKEN=your_token_here
 ```
 
 ## Usage
